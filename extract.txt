@@ -1,0 +1,6 @@
+1. Open the assigned Daily revenue chart through GA6 while the window is open. Copy the Assignment ID shown above the chart.
+2. Select Week 1 in the Week dropdown. Click each date button from D01 through D06.
+3. After each click, check the date beside USD below the buttons. Read the digits in the small image immediately to its right. The image's accessible label does not contain the amount. Use the rendered digits, since the bar heights are rounded.
+4. Select Week 2 and repeat for D07 through D12.
+5. Revisit D12 through D07, switch to Week 1, then revisit D06 through D01. Compare each display with the recorded amount.
+6. In report.json, set assignment to the displayed ID and values to a mapping of the 12 unique date codes to whole-dollar JSON integers. Omit commas within numbers, currency symbols, private links and account details.
